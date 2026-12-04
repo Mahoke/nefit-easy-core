@@ -20,7 +20,7 @@ Devices related to the Nefit Easy, like the Worcester Wave, the Junkers Control,
 
 ### Installation
 
-This library requires Node.js 4.0.0 or later.
+Requires Node.js 22.13.0 or later.
 
 #### Install it as a Node module
 
